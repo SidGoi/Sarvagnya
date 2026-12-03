@@ -1,0 +1,16 @@
+{
+  "name": "Sarvagnya — YTK Gosthi & Sevak Portal",
+  "short_name": "Sarvagnya",
+  "description": "Monthly Gosthi scheduling, materials, Aheval reporting, and Sevak directory portal.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#b45309",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
